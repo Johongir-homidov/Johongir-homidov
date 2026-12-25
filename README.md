@@ -1,28 +1,45 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Johongir Homidov. Yuqoridan ko'rinadigan dalalar, o'rtada asalari uyalari va himoya doirasi.">
+  <img src="assets/banner-light.svg" width="100%" alt="johongir. To'rtta dala: Xarita, Katalog, Ogohlantirish va API, o'rtada asalari uyalari.">
 </picture>
 
-Salom, men Johongir. O'zbekistonda veb-ilovalar ustida ishlayman.
+Salom, men Johongir. O'zbekistonda veb-ilovalar ustida ishlayman. Asosiy loyiham asalarilarni dala dorilashidan himoya qiladi.
 
 ## AriQalqon
 
-Asalarilarni dalalarga sepiladigan dorilardan himoya qiladigan xizmat. Dehqon dalasini xaritada chizadi va dorilash sanasini kiritadi. Atrofdagi asalarichi esa xavfli dala yaqinida bo'lsa, ogohlantirish oladi.
+<img src="assets/ariqalqon.jpg" width="100%" alt="AriQalqon bosh sahifasi: Dala dorilanadi, asalarichi darhol biladi">
 
-Loyiha [Umud](https://github.com/umuddev) bilan birga qilingan. Mening qismim:
+Dehqon dalasini xaritada chizadi va dorilash sanasini kiritadi. Atrofdagi asalarichi xavfli dala yaqinida bo'lsa, ogohlantirish oladi va uyalarini vaqtida ko'chiradi.
 
-- 2299 ta preparat va o'g'it katalogi hamda preparat qidiruvi
-- tashqi tizimlar uchun REST API, webhooklar va integratsiyalar paneli
+Loyiha [Umud](https://github.com/umuddev) bilan birga qilingan. Mening qismim: 2299 ta preparat va o'g'it katalogi, preparat qidiruvi, tashqi tizimlar uchun REST API va webhooklar.
 
-React, TypeScript, PostgreSQL. Kodi yopiq.
+React, TypeScript, Node.js, PostgreSQL (kodi yopiq)
 
-## Boshqa loyihalar
+## Umudning loyihalari
 
-Umudning loyihalari, bu hisobda nusxasi saqlanadi.
+Quyidagi loyihalar Umudniki, bu hisobda nusxasi saqlanadi.
+
+### Chronix
+
+<a href="https://chronix.uz"><img src="assets/chronix.jpg" width="100%" alt="Chronix bosh sahifasi: xizmat, joy va sana bo'yicha qidiruv"></a>
+
+Salon, barbershop, stomatologiya va spa uchun onlayn bron. Mijoz sayt yoki ilovadan yoziladi, muassasa jadvalini veb-paneldan yuritadi.
+
+**[chronix.uz saytini ochish](https://chronix.uz)** (kodi yopiq)<br>
+FastAPI, PostgreSQL, React, React Native
+
+### Active Home
+
+<a href="https://github.com/Johongir-homidov/activehomiloyxa"><img src="assets/activehome.jpg" width="100%" alt="Active Home bosh sahifasi: uy, material va mutaxassis qidiruvi"></a>
+
+Uy-joy va qurilish e'lonlari maydoni, hali tugallanmagan.
+
+**[Kodni ko'rish](https://github.com/Johongir-homidov/activehomiloyxa)**<br>
+FastAPI, PostgreSQL, MinIO
+
+### Yana
 
 | Loyiha | Nima qiladi | Texnologiyalar |
 |---|---|---|
-| [Chronix](https://chronix.uz) | Salon, klinika va spa uchun onlayn bron | FastAPI, PostgreSQL, React, React Native |
-| [Active Home](https://github.com/Johongir-homidov/activehomiloyxa) | Uy-joy va qurilish e'lonlari maydoni, hali tugallanmagan | FastAPI, PostgreSQL |
 | CRM Nazorat | Lidlar, mijozlar va to'lovlar hisobi | Next.js, Prisma, PostgreSQL |
 | Al Fajr | Qo'lda tikilgan joynamozlar sayti, hozircha yopiq | HTML, CSS, JavaScript |
