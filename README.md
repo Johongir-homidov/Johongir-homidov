@@ -23,5 +23,6 @@ Umudning loyihalari, bu hisobda nusxasi saqlanadi.
 | Loyiha | Nima qiladi | Texnologiyalar |
 |---|---|---|
 | [Chronix](https://chronix.uz) | Salon, klinika va spa uchun onlayn bron | FastAPI, PostgreSQL, React, React Native |
+| [Active Home](https://github.com/Johongir-homidov/activehomiloyxa) | Uy-joy va qurilish e'lonlari maydoni, hali tugallanmagan | FastAPI, PostgreSQL |
 | CRM Nazorat | Lidlar, mijozlar va to'lovlar hisobi | Next.js, Prisma, PostgreSQL |
-| [Al Fajr](https://github.com/Johongir-homidov/alfajr) | Qo'lda tikilgan joynamozlar sayti, hozircha yopiq | HTML |
+| Al Fajr | Qo'lda tikilgan joynamozlar sayti, hozircha yopiq | HTML, CSS, JavaScript |
